@@ -1,0 +1,75 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+  background: rgb(230, 223, 223);
+}
+
+.container{
+  width: 40%;
+  height: 400px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: white;
+  margin: 150px auto 0;
+}
+
+.converter{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.converter input{
+  width: 80%;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+  border: 1px solid gray;
+  outline: none;
+  font-weight: 700;
+}
+
+.reverse{
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: chocolate;
+  border: none;
+  cursor: pointer;
+}
+
+.submit{
+  padding: 10px 25px;
+  border-radius: 15px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  background-color: #4547ac;
+  color: whitesmoke;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 5px;
+  gap: 10px;
+}
+.currency-select {
+  border: none;
+  background: transparent;
+  outline: none;
+  cursor: pointer;
+  font-weight: bold;
+}
