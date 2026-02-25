@@ -64,9 +64,9 @@ body{
   border: 1px solid #ccc;
   border-radius: 4px;
   padding: 5px;
-  gap: 10px;
+  gap: 10px ;
 }
-.currency-select {
+.amount-currency-select, .converted-currency-select {
   border: none;
   background: transparent;
   outline: none;
